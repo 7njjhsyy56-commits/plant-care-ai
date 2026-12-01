@@ -1,0 +1,26 @@
+{
+  "Homalomena rubescens": {
+    "moisture_min": 40,
+    "moisture_max": 65,
+    "light_min": 500,
+    "light_max": 2500,
+    "temp_min": 18,
+    "temp_max": 30
+  },
+  "Calla palustris": {
+    "moisture_min": 60,
+    "moisture_max": 85,
+    "light_min": 500,
+    "light_max": 3000,
+    "temp_min": 10,
+    "temp_max": 24
+  },
+  "Philodendron fibraecataphyllum": {
+    "moisture_min": 35,
+    "moisture_max": 60,
+    "light_min": 500,
+    "light_max": 2500,
+    "temp_min": 18,
+    "temp_max": 29
+  }
+}
